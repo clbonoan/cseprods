@@ -276,9 +276,6 @@
     --tw-border-style: none;
     border-style: none;
   }
-  .bg-\[\#181715\] {
-    background-color: #181715;
-  }
   .bg-\[\#181715\]\/40 {
     background-color: color-mix(in oklab, #181715 40%, transparent);
   }
@@ -466,10 +463,6 @@
 .mobile-menu {
   padding: 110px 32px 32px;
   gap: 20px;
-}
-body:has(#mobile-menu.open) {
-  overflow: hidden;
-  touch-action: none;
 }
 .mobile-link {
   line-height: 1;

@@ -27,7 +27,7 @@
         </div> 
 
         <!-- hamburger button for mobile view -->
-        <button id="menu-button" onclick="toggleMenu()" aria-label="open menu" class="lg:hidden text-white font-normal text-[24px]
+        <button id="menu-button" onclick="toggleMenu()" class="lg:hidden text-white font-normal text-[24px]
         bg-transparent border-none cursor-pointer p-1">
             <svg id="icon-open" class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square">
                 <line x1="3" y1="6"  x2="21" y2="6"  />  <!-- top -->
@@ -43,11 +43,11 @@
     </nav>
 
     <div id="mobile-menu" class="mobile-menu hidden flex-col fixed inset-0 w-full h-full bg-[#181715]/40 backdrop-blur-md z-40">
-        <a href="#" class="text-white font-medium no-underline hover:text-[#fe1f00] text-6xl tracking-tight">HOME</a>
-        <a href="#events" class="text-white font-medium no-underline hover:text-[#fe1f00] text-6xl tracking-tight">EVENTS</a>
-        <a href="#about" class="text-white font-medium no-underline hover:text-[#fe1f00] text-6xl tracking-tight">ABOUT</a>
-        <a href="#sponsorships" class="text-white font-medium no-underline hover:text-[#fe1f00] text-6xl tracking-tight">SPONSORSHIPS</a>
-        <a href="#contact" class="text-white font-medium no-underline hover:text-[#fe1f00] text-6xl tracking-tight">CONTACT</a>
+        <a href="#" onclick="closeMenu()" class="text-white font-medium no-underline hover:text-[#fe1f00] text-6xl tracking-tight">HOME</a>
+        <a href="#events" onclick="closeMenu()" class="text-white font-medium no-underline hover:text-[#fe1f00] text-6xl tracking-tight">EVENTS</a>
+        <a href="#about" onclick="closeMenu()" class="text-white font-medium no-underline hover:text-[#fe1f00] text-6xl tracking-tight">ABOUT</a>
+        <a href="#sponsorships" onclick="closeMenu()" class="text-white font-medium no-underline hover:text-[#fe1f00] text-6xl tracking-tight">SPONSORSHIPS</a>
+        <a href="#contact" onclick="closeMenu()" class="text-white font-medium no-underline hover:text-[#fe1f00] text-6xl tracking-tight">CONTACT</a>
     </div>
 
     <!-- hero image for background -->

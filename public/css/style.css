@@ -62,10 +62,10 @@
     gap: 20px;
 }
 
-body:has(#mobile-menu.open) {
+/* body:has(#mobile-menu.open) {
     overflow: hidden;
     touch-action: none;     /* prevent touch dragging on mobile */
-}
+/* } */
 
 .mobile-link {
     line-height: 1
