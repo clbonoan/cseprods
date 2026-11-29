@@ -8,6 +8,24 @@
     }
 } */
 
+/* @theme {
+    --font-display: "Anton", sans-serif;
+    --font-sans: "Inter", sans-serif;
+} */
+
+@layer base {
+    html, body {
+        font-family: "Anton", sans-serif;
+        background-color: #181715;
+        color: white;
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        max-width: 100%;
+        overflow-x: clip;
+    }
+}
+
 @media (min-width: 768px) {
     .nav-logo-img {
         height: 56px;
@@ -23,19 +41,6 @@
     }
 }
 
-html, body {
-    font-family: "Anton", sans-serif;
-    background-color: #181715;
-    color: white;
-    margin: 0;
-    padding: 0;
-    height: 100%;
-    max-width: 100%;
-}
-
-html, body {
-    overflow-x: clip;
-}
 
 .nav-logo {
     display: flex;
@@ -55,6 +60,11 @@ html, body {
 .mobile-menu {
     padding: 110px 32px 32px;
     gap: 20px;
+}
+
+body:has(#mobile-menu.open) {
+    overflow: hidden;
+    touch-action: none;     /* prevent touch dragging on mobile */
 }
 
 .mobile-link {
@@ -86,4 +96,9 @@ html, body {
 .cta-arrow.material-symbols-sharp {
     font-variation-settings: 'wght' 700;
     font-size: 24px;
+}
+
+.events-section, .about-section, .sponsorships-section, .contact-section {
+    min-height: 100vh;
+    background-color: #474447;
 }
