@@ -4,6 +4,7 @@ function toggleMenu() {
     const isOpen = menu.classList.toggle('hidden') === false;
 
     menu.classList.toggle('flex', isOpen);
+    menu.classList.toggle('open', isOpen);
     document.getElementById('icon-open').classList.toggle('hidden', isOpen);
     document.getElementById('icon-close').classList.toggle('hidden', !isOpen);
     button.setAttribute('aria-label', isOpen ? 'close menu' : 'open menu');
@@ -11,6 +12,6 @@ function toggleMenu() {
     document.querySelector('nav').classList.toggle('bg-[#181715]', isOpen);
 
     const nav = document.querySelector('nav');
-    nav.classList.toggle('bg-[#181715]/50', !isOpen);
+    nav.classList.toggle('bg-[#181715]/40', !isOpen);
     nav.classList.toggle('bg-transparent', isOpen);
 }
