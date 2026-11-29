@@ -11,7 +11,7 @@
 
 <body>
     <!-- tailwind nav bar -->
-    <nav class="bg-[#181715]/40 flex items-center justify-between fixed w-full top-0 py-1 px-8 text-[24px] z-50">
+    <nav class="bg-[#0a0a0a]/40 flex items-center justify-between fixed w-full top-0 py-1 px-8 text-[24px] z-50">
         <!-- left side nav (logo) -->
         <a href="#" class="nav-logo no-underline">
             <img src="images/cseproductions-logo.png" alt="CSE Productions" class="nav-logo-img">
@@ -30,19 +30,19 @@
         <button id="menu-button" onclick="toggleMenu()" class="lg:hidden text-white font-normal text-[24px]
         bg-transparent border-none cursor-pointer p-1">
             <svg id="icon-open" class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square">
-                <line x1="3" y1="6"  x2="21" y2="6"  />  <!-- top -->
+                <line x1="3" y1="6"  x2="21" y2="6" />  <!-- top -->
                 <line x1="3" y1="12" x2="21" y2="12" />  <!-- middle -->
                 <line x1="3" y1="18" x2="21" y2="18" />  <!-- bottom -->
             </svg>
             <svg id="icon-close" class="w-8 h-8 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
             stroke-linecap="square">
-                <line x1="5"  y1="5" x2="19" y2="19" />  <!-- top left to bottom right -->
-                <line x1="19" y1="5" x2="5"  y2="19" />  <!-- top right to bottom left -->
+                <line x1="5" y1="5" x2="20" y2="20" />  <!-- top left to bottom right -->
+                <line x1="20" y1="5" x2="5"  y2="20" />  <!-- top right to bottom left -->
             </svg>
         </button>
     </nav>
 
-    <div id="mobile-menu" class="mobile-menu hidden flex-col fixed inset-0 w-full h-full bg-[#181715]/40 backdrop-blur-md z-40">
+    <div id="mobile-menu" class="mobile-menu hidden flex-col fixed inset-0 w-full h-full bg-[#0a0a0a]/40 backdrop-blur-md z-40">
         <a href="#" onclick="closeMenu()" class="text-white font-medium no-underline hover:text-[#fe1f00] text-6xl tracking-tight">HOME</a>
         <a href="#events" onclick="closeMenu()" class="text-white font-medium no-underline hover:text-[#fe1f00] text-6xl tracking-tight">EVENTS</a>
         <a href="#about" onclick="closeMenu()" class="text-white font-medium no-underline hover:text-[#fe1f00] text-6xl tracking-tight">ABOUT</a>
@@ -54,10 +54,10 @@
     <header class="hero relative w-full flex items-end overflow-hidden">
         <!-- background photo -->
         <img src="images/hero.jpg" alt="Crowd at co-produced concert" class="absolute inset-0 w-full h-full object-cover">
-        <div class="hero-overlay absolute inset-0"></div>
+        <div class="hero-overlay absolute inset-0 bg-linear-to-b from-70% to-[#070707]"></div>
         <div class="relative w-full px-5 md:px-8 pb-10 md:pb-14 grid gap-10 md:grid-cols-[1fr_auto] md:items-end">
             <!-- headline -->
-            <div class="bg-[#181715]/40 p-5 md:p-8 justify-self-start">
+            <div class="bg-[#0a0a0a]/40 p-5 md:p-8 justify-self-start">
                 <p class="hero-label text-[#fbf7f4] text-xl md:text-3xl tracking-[3px] md:tracking-[4px]">
                     EVENT &amp; CONCERT PRODUCTION
                 </p>
@@ -67,7 +67,7 @@
             </div>
 
             <!-- right column: show next event date and contact -->
-            <div class="max-w-sm bg-[#181715]/40 p-5 md:p-8">
+            <div class="max-w-sm bg-[#0a0a0a]/40 p-5 md:p-8">
                 <div class="flex items-baseline gap-3 text-[#fbf7f4]">
                     <span class="text-5xl md:text-6xl">FEB 12</span>
                     <span class="text-xl md:text-3xl">2027</span>
@@ -83,28 +83,31 @@
                 </a>
             </div>
         </div>
-
     </header>
 
     <main>
-        <section id="events" class="events-section">
-            <h2 class="section-title">UPCOMING EVENTS</h2>
-            
+        <section id="events" class="page-section">
+            <div id="events-content">
+                <p class="desc">Loading...</p>
+            </div>
         </section>
 
-        <section id="about" class="about-section">
-            <h2 class="section-title">ABOUT</h2>
-            
+        <section id="about" class="page-section">
+            <div id="about-content">
+                <p class="desc">Loading...</p>
+            </div>
         </section>
 
-        <section id="sponsorships" class="sponsorships-section">
-            <h2 class="section-title">SPONSORSHIPS</h2>
-            
+        <section id="sponsorships" class="page-section">
+            <div id="sponsorships-content">
+                <p class="desc">Loading...</p>
+            </div>
         </section>
 
-        <section id="contact" class="contact-section">
-            <h2 class="section-title">CONTACT</h2>
-            
+        <section id="contact" class="page-section">
+            <div id="contact-content">
+                <p class="desc">Loading...</p>
+            </div>
         </section>
     </main>
 
