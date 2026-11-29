@@ -16,7 +16,7 @@
 @layer base {
     html, body {
         font-family: "Anton", sans-serif;
-        background-color: #181715;
+        background-color: #0a0a0a;
         color: white;
         margin: 0;
         padding: 0;
@@ -41,6 +41,16 @@
     }
 }
 
+@utility site-container {
+    width: 100%;
+    max-width: var(--container-7xl);   /* 80rem / 1280px */
+    margin-inline: auto;
+    padding-inline: --spacing(5);
+
+    @variant md {
+        padding-inline: --spacing(8);
+    }
+}
 
 .nav-logo {
     display: flex;
@@ -98,7 +108,12 @@
     font-size: 24px;
 }
 
-.events-section, .about-section, .sponsorships-section, .contact-section {
+/* .events-section, .about-section, .sponsorships-section, .contact-section { */
+.page-section {   
     min-height: 100vh;
-    background-color: #474447;
+    background-color: #070707;
 }
+
+/* #events-content {
+
+} */
