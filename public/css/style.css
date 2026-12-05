@@ -137,6 +137,7 @@
     font-size: clamp(24px, 5vw, 48px);
     line-height: 1;
     color: white;
+    letter-spacing: 1px;
 }
 
 .stat-label {
@@ -144,5 +145,26 @@
     color: #dadada;
     font-size: 20px;
     margin-top: 12px;
-    /* letter-spacing: 1px; */
+}
+
+/* event section */
+
+.event-date {
+    font-family: "Anton", sans-serif;    
+    font-size: clamp(24px, 5vw, 32px);
+    line-height: 1;
+    color: white;
+    letter-spacing: 1px;
+}
+
+.event-title {
+    font-family: "Inter", sans-serif;
+    color: white;
+    font-size: 20px;
+}
+
+.desc-event {
+    font-family: "Inter", sans-serif;
+    color: white;
+    font-size: 20px;
 }
