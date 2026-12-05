@@ -182,7 +182,7 @@
 .event-title {
     font-family: "Inter", sans-serif;
     color: white;
-    font-size: 20px;
+    font-size: 22px;
 }
 
 .desc-event {
@@ -220,7 +220,7 @@
     text-align: center;
 }
 
-.button-sponsor {
+.main-button {
     display: inline-flex;
     align-items: center;
     gap: 12px;
@@ -238,13 +238,36 @@
     transition: background 0.2s, transform 0.2s;
 }
 
-.button-sponsor:hover {
+.main-button:hover {
     background: white;
     color: #fe1f00;
     transform: translateY(-2px);
 }
 
-.button-sponsor:focus-visible {
+.main-button:focus-visible {
     outline: 2px solid white;
     outline-offset: 3px;
+}
+
+/* contact section */
+.follow-title {
+    font-family: "Anton", sans-serif;
+    color: white;
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+
+.social-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: "Inter", sans-serif;
+    font-size: 18px;
+    color: white;
+    transition: color 0.2s;
+}
+
+.social-link:hover,
+.social-link:focus-visible {
+    color: #fe1f00;
 }
