@@ -124,3 +124,6 @@ function initEventDots() {
 
     cards.forEach((card) => dotObserver.observe(card));
 }
+
+// automatically update the year for the footer
+document.getElementById('year').textContent = new Date().getFullYear();
