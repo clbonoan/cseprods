@@ -271,3 +271,8 @@
 .social-link:focus-visible {
     color: #fe1f00;
 }
+
+.footer-desc {
+    font-family: "Inter", sans-serif;
+    font-size: 11px;
+}
