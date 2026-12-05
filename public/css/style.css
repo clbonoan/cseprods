@@ -43,7 +43,7 @@
 
 @utility site-container {
     width: 100%;
-    max-width: var(--container-7xl);   /* 80rem / 1280px */
+    max-width: 1920px;  /* 1536px */
     margin-inline: auto;
     padding-inline: --spacing(5);
 
