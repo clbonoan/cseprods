@@ -51,9 +51,76 @@ async function loadAllSections() {
 
     await Promise.all(sections.map(loadSection));
 
+    initReveal();
+
+    initEventDots();
+
     if (location.hash) {
         document.querySelector(location.hash)?.scrollIntoView();
     }
 }
 
 loadAllSections();
+
+// fade event cards in when scroll into view
+function initReveal() {
+    const items = document.querySelectorAll('.reveal');
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                observer.unobserve(entry.target);   // only animate once
+            } 
+        });
+    }, { threshold: 0.4 });     // trigger when 40% of the card is visible
+
+    items.forEach((item, index) => {
+        // takes each card 200ms longer than the last to fade in
+        item.style.transitionDelay = `${(index % 4) * 200}ms`;
+        observer.observe(item);
+    });
+}
+
+// dot indicators for the mobile view event swipe row
+function initEventDots() {
+    const list = document.getElementById('event-list');
+    const dotsContainer = document.getElementById('event-dots');
+    if (!list || !dotsContainer) return;
+
+    const cards = list.querySelectorAll('article');
+
+    // one dot per flyer
+    const dots = [];
+
+    cards.forEach((card, index) => {
+        // make a dot for each flyer in the row
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = 'event-dot';
+        dot.setAttribute('aria-label', `go to event ${index + 1}`);
+
+        dotsContainer.appendChild(dot);
+        dots.push(dot);
+    });
+
+    // first flyer showing when the page loads
+    dots[0]?.classList.add('active');
+
+    // highlight the dot of the flyer in view
+    const dotObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                const index = Array.from(cards).indexOf(entry.target);
+
+                dots.forEach((dot) => dot.classList.remove('active'));
+                dots[index].classList.add('active');
+            }
+        });
+    }, {
+        root: list,
+        threshold: 0.7      // flyer counts as "current" card when 70% is visible
+    });
+
+    cards.forEach((card) => dotObserver.observe(card));
+}
