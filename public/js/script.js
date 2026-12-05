@@ -57,6 +57,7 @@ async function loadAllSections() {
 
     if (location.hash) {
         document.querySelector(location.hash)?.scrollIntoView();
+        history.replaceState(null, '', location.pathname);   // remove # from url
     }
 }
 
@@ -127,3 +128,23 @@ function initEventDots() {
 
 // automatically update the year for the footer
 document.getElementById('year').textContent = new Date().getFullYear();
+
+// scroll to sections without adding # to the url
+document.addEventListener('click', (event) => {
+    const link = event.target.closest('a[href^="#"]');
+    console.log('link:', link, 'href:', link?.getAttribute('href'));
+    
+    if (!link) return;
+
+    const href = link.getAttribute('href');
+
+    event.preventDefault();     // stop browser from jumping and the hash in url
+    closeMenu();    // close mobile menu if open
+
+    if (href === '#') {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        return;
+    }
+
+    document.querySelector(href)?.scrollIntoView({ behavior: 'smooth' });
+});
