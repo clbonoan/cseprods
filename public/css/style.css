@@ -114,6 +114,35 @@
     background-color: #070707;
 }
 
-/* #events-content {
+.section-title {
+    font-family: "Anton", sans-serif;
+    text-transform: uppercase;
+    font-size: clamp(40px, 6vw, 72px);
+    line-height: 1;
+    letter-spacing: 1px;
+    margin-bottom: 24px;
+}
 
-} */
+.desc {
+    font-family: "Inter", sans-serif;
+    color: white;
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+/* about section */
+.stat-number {
+    font-family: "Anton", sans-serif;    
+    /* font-weight: 600; */
+    font-size: clamp(24px, 5vw, 48px);
+    line-height: 1;
+    color: white;
+}
+
+.stat-label {
+    font-family: "Inter", sans-serif;
+    color: #dadada;
+    font-size: 20px;
+    margin-top: 12px;
+    /* letter-spacing: 1px; */
+}
