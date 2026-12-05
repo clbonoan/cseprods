@@ -271,9 +271,6 @@
   .w-8 {
     width: calc(var(--spacing) * 8);
   }
-  .w-\[80\%\] {
-    width: 80%;
-  }
   .w-\[90\%\] {
     width: 90%;
   }
@@ -310,8 +307,8 @@
   .snap-center {
     scroll-snap-align: center;
   }
-  .snap-start {
-    scroll-snap-align: start;
+  .scrollbar-none {
+    scrollbar-width: none;
   }
   .grid-cols-3 {
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -431,9 +428,6 @@
   }
   .px-8 {
     padding-inline: calc(var(--spacing) * 8);
-  }
-  .px-\[10\%\] {
-    padding-inline: 10%;
   }
   .py-1 {
     padding-block: var(--spacing);
