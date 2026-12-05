@@ -41,6 +41,19 @@
     }
 }
 
+@media (prefers-reduced-motion: no-preference) {
+    .reveal {
+        opacity: 0;
+        transform: translateY(2rem);
+        transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+
+    .reveal.is-visible {
+        opacity: 1;
+        transform: none;
+    }
+}
+
 @utility site-container {
     width: 100%;
     max-width: 1920px;  /* 1536px */
@@ -167,4 +180,17 @@
     font-family: "Inter", sans-serif;
     color: white;
     font-size: 20px;
+}
+
+.event-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 9999px;
+    background: rgb(255 255 255 / 0.3);
+    transition: background 0.3s, width 0.3s;
+}
+
+.event-dot.active {
+    /* width: 24px;        active dot stretches into a pill */
+    background: #fe1f00;
 }
