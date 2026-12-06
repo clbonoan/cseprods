@@ -9,6 +9,9 @@ node_modules/
 # images folder
 public/images/
 
+# docs folder
+public/docs/
+
 # logs
 logs/
 *.log
