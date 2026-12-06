@@ -207,7 +207,7 @@
 /* sponsorship section */
 .tier-card {
     /* box */
-    border: 1px dashed rgba(255, 255, 255, 0.120);
+    /* border: 1px dashed rgba(255, 255, 255, 0.120); */
     padding: 32px 24px;
     min-height: 280px;
     background: rgb(255 255 255/0.02);
@@ -218,6 +218,28 @@
     justify-content: center;
     gap: 8px;
     text-align: center;
+}
+
+.tier-title, .tier-price {
+    font-family: "Anton", sans-serif;
+    color: white;
+    font-size: 28px;
+    letter-spacing: 3px;
+    font-weight: 200;
+}
+
+.tier-desc, .extras-desc {
+    font-family: "Inter", sans-serif;
+    color: white;
+    font-size: 18px;
+}
+
+.extras-title {
+    font-family: "Anton", sans-serif;
+    color: white;
+    font-size: 22px;
+    letter-spacing: 1px;
+    font-weight: 200;    
 }
 
 .main-button {
