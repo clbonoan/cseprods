@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://csepresents.com/sitemap.xml
